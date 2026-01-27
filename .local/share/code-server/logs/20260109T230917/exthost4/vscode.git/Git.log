@@ -1,0 +1,87 @@
+2026-01-27 03:59:51.007 [info] [main] Log level: Info
+2026-01-27 03:59:51.007 [info] [main] Validating found git in: "git"
+2026-01-27 03:59:51.007 [info] [main] Using git "2.43.0" from "git"
+2026-01-27 03:59:51.007 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-27 03:59:51.007 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-27 03:59:51.007 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.008 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-27 03:59:51.008 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.012 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.012 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.017 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.017 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.021 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.021 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.025 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.025 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.029 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.029 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.033 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-27 03:59:51.033 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.041 [info] > git rev-parse --show-toplevel [5ms]
+2026-01-27 03:59:51.041 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.046 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-27 03:59:51.051 [info] > git rev-parse --path-format=relative --show-toplevel [3ms]
+2026-01-27 03:59:51.056 [info] > git rev-parse --git-dir --git-common-dir [3ms]
+2026-01-27 03:59:51.072 [info] [Model][openRepository] Opened repository (path): /home/ccolinme/Assignment1Part1
+2026-01-27 03:59:51.072 [info] [Model][openRepository] Opened repository (real path): /home/ics-home/Assignment1Part1
+2026-01-27 03:59:51.079 [info] > git config --get commit.template [3ms]
+2026-01-27 03:59:51.083 [info] > git rev-parse --show-toplevel [5ms]
+2026-01-27 03:59:51.088 [info] > git rev-parse --path-format=relative --show-toplevel [3ms]
+2026-01-27 03:59:51.092 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-01-27 03:59:51.093 [info] > git rev-parse --git-dir --git-common-dir [3ms]
+2026-01-27 03:59:51.098 [info] [Model][openRepository] Opened repository (path): /home/ccolinme/ics32
+2026-01-27 03:59:51.098 [info] [Model][openRepository] Opened repository (real path): /home/ics-home/ics32
+2026-01-27 03:59:51.104 [info] > git config --get commit.template [2ms]
+2026-01-27 03:59:51.113 [info] > git rev-parse --show-toplevel [10ms]
+2026-01-27 03:59:51.113 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-01-27 03:59:51.117 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-27 03:59:51.118 [info] > git status -z -uall [11ms]
+2026-01-27 03:59:51.119 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-01-27 03:59:51.147 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [35ms]
+2026-01-27 03:59:51.180 [info] > git config --get commit.template [34ms]
+2026-01-27 03:59:51.180 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [39ms]
+2026-01-27 03:59:51.187 [info] > git config --get --local branch.master.vscode-merge-base [3ms]
+2026-01-27 03:59:51.187 [warning] [Git][config] git config failed: Failed to execute git
+2026-01-27 03:59:51.198 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-01-27 03:59:51.205 [info] > git status -z -uall [13ms]
+2026-01-27 03:59:51.205 [info] > git reflog master --grep-reflog=branch: Created from *. [15ms]
+2026-01-27 03:59:51.208 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-01-27 03:59:51.221 [info] > git status -z -uall [20ms]
+2026-01-27 03:59:51.221 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [13ms]
+2026-01-27 03:59:51.222 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-01-27 03:59:51.222 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-01-27 03:59:51.226 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [22ms]
+2026-01-27 03:59:51.232 [info] > git merge-base refs/heads/master refs/remotes/origin/master [6ms]
+2026-01-27 03:59:51.238 [info] > git config --get commit.template [17ms]
+2026-01-27 03:59:51.238 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [23ms]
+2026-01-27 03:59:51.244 [info] > git merge-base refs/heads/master refs/remotes/origin/master [14ms]
+2026-01-27 03:59:51.249 [info] > git config --get --local branch.main.vscode-merge-base [6ms]
+2026-01-27 03:59:51.249 [warning] [Git][config] git config failed: Failed to execute git
+2026-01-27 03:59:51.252 [info] > git diff --name-status -z --diff-filter=ADMR af3e4fd633a00db098fca6231483e89125ed82be...refs/remotes/origin/master [15ms]
+2026-01-27 03:59:51.254 [info] > git diff --name-status -z --diff-filter=ADMR af3e4fd633a00db098fca6231483e89125ed82be...refs/remotes/origin/master [7ms]
+2026-01-27 03:59:51.255 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2026-01-27 03:59:51.301 [info] > git status -z -uall [41ms]
+2026-01-27 03:59:51.301 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2026-01-27 03:59:51.305 [info] > git reflog main --grep-reflog=branch: Created from *. [53ms]
+2026-01-27 03:59:51.327 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [20ms]
+2026-01-27 03:59:51.327 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-01-27 03:59:51.327 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-01-27 03:59:51.335 [info] > git merge-base refs/heads/main refs/remotes/origin/main [5ms]
+2026-01-27 03:59:51.337 [info] > git merge-base refs/heads/main refs/remotes/origin/main [6ms]
+2026-01-27 03:59:51.344 [info] > git diff --name-status -z --diff-filter=ADMR 1ea9baa8ea235dc49a5bf060da3ccc4b50840c2f...refs/remotes/origin/main [7ms]
+2026-01-27 03:59:51.345 [info] > git diff --name-status -z --diff-filter=ADMR 1ea9baa8ea235dc49a5bf060da3ccc4b50840c2f...refs/remotes/origin/main [6ms]
+2026-01-27 03:59:51.847 [info] > git check-ignore -v -z --stdin [4ms]
+2026-01-27 03:59:51.850 [info] > git check-ignore -v -z --stdin [4ms]
+2026-01-27 03:59:55.891 [info] > git check-ignore -v -z --stdin [4ms]
+2026-01-27 03:59:57.206 [info] > git check-ignore -v -z --stdin [5ms]

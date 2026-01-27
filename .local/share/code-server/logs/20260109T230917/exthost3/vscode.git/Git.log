@@ -1,0 +1,11 @@
+2026-01-27 03:59:24.165 [info] [main] Log level: Info
+2026-01-27 03:59:24.165 [info] [main] Validating found git in: "git"
+2026-01-27 03:59:24.165 [info] [main] Using git "2.43.0" from "git"
+2026-01-27 03:59:24.165 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-27 03:59:24.165 [warning] [Model][traverseWorkspaceFolder] Unable to read workspace folder '/home/ccolinme/lab1/.git/branches': Error: ENOENT: no such file or directory, scandir '/home/ccolinme/lab1/.git/branches'
+2026-01-27 03:59:24.165 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/home/ccolinme/lab1/.git/branches". Error:Error: ENOENT: no such file or directory, realpath '/home/ccolinme/lab1/.git/branches'
+2026-01-27 03:59:24.165 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-27 03:59:25.689 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/home/ccolinme/lab1/.git/branches". Error:Error: ENOENT: no such file or directory, realpath '/home/ccolinme/lab1/.git/branches'
+2026-01-27 03:59:38.928 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-27 03:59:38.928 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

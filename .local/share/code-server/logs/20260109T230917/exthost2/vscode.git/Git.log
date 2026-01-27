@@ -1,0 +1,269 @@
+2026-01-09 23:11:05.315 [info] [main] Log level: Info
+2026-01-09 23:11:05.315 [info] [main] Validating found git in: "git"
+2026-01-09 23:11:05.315 [info] [main] Using git "2.43.0" from "git"
+2026-01-09 23:11:05.315 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-09 23:11:05.315 [info] > git rev-parse --show-toplevel [4ms]
+2026-01-09 23:11:05.315 [info] fatal: this operation must be run in a work tree
+2026-01-09 23:11:05.315 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-09 23:12:36.924 [info] > git rev-parse --show-toplevel [4ms]
+2026-01-09 23:12:36.930 [info] > git rev-parse --path-format=relative --show-toplevel [3ms]
+2026-01-09 23:12:47.717 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-09 23:12:47.722 [info] > git rev-parse --path-format=relative --show-toplevel [3ms]
+2026-01-09 23:12:47.728 [info] > git rev-parse --git-dir --git-common-dir [2ms]
+2026-01-09 23:12:47.742 [info] [Model][openRepository] Opened repository (path): /home/ccolinme/lab1
+2026-01-09 23:12:47.742 [info] [Model][openRepository] Opened repository (real path): /home/ics-home/lab1
+2026-01-09 23:12:47.751 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:12:47.752 [info] > git config --get commit.template [4ms]
+2026-01-09 23:12:47.753 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-01-09 23:12:47.754 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:12:47.764 [info] > git status -z -uall [7ms]
+2026-01-09 23:12:47.766 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-09 23:12:47.782 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-01-09 23:12:47.782 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:12:47.783 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-01-09 23:12:47.787 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:12:47.787 [info] > git config --get commit.template [6ms]
+2026-01-09 23:12:47.790 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-01-09 23:12:47.790 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:12:47.797 [info] > git status -z -uall [4ms]
+2026-01-09 23:12:47.799 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-01-09 23:12:48.296 [info] > git check-ignore -v -z --stdin [3ms]
+2026-01-09 23:12:49.789 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [14ms]
+2026-01-09 23:12:49.789 [info] fatal: bad revision 'refs/heads/master'
+2026-01-09 23:12:49.789 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-01-09 23:12:58.091 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [3ms]
+2026-01-09 23:12:58.091 [info] fatal: bad revision 'refs/heads/master'
+2026-01-09 23:12:58.091 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-01-09 23:13:07.489 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:13:07.490 [info] > git config --get commit.template [9ms]
+2026-01-09 23:13:07.491 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-01-09 23:13:07.491 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:13:07.498 [info] > git status -z -uall [4ms]
+2026-01-09 23:13:07.501 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-09 23:16:18.197 [info] > git add -A -- lab1.py [19ms]
+2026-01-09 23:16:18.205 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:16:18.205 [info] > git config --get commit.template [3ms]
+2026-01-09 23:16:18.209 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-01-09 23:16:18.209 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:16:18.216 [info] > git status -z -uall [5ms]
+2026-01-09 23:16:18.218 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-01-09 23:16:18.610 [info] > git show --textconv :lab1.py [8ms]
+2026-01-09 23:16:18.610 [info] > git show --textconv HEAD:lab1.py [5ms]
+2026-01-09 23:16:18.610 [info] > git ls-files --stage -- lab1.py [3ms]
+2026-01-09 23:16:18.616 [info] > git ls-tree -l HEAD -- lab1.py [7ms]
+2026-01-09 23:16:18.616 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:16:18.619 [info] > git hash-object -t tree /dev/null [4ms]
+2026-01-09 23:16:18.620 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:16:18.620 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [8ms]
+2026-01-09 23:16:18.621 [info] > git hash-object -t tree /dev/null [3ms]
+2026-01-09 23:16:18.621 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:16:19.412 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:16:19.413 [info] > git config --get commit.template [3ms]
+2026-01-09 23:16:19.416 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-01-09 23:16:19.416 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:16:19.423 [info] > git status -z -uall [5ms]
+2026-01-09 23:16:19.424 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-01-09 23:16:19.545 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-09 23:16:19.551 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:16:19.610 [info] > git show --textconv :lab1.py [5ms]
+2026-01-09 23:16:23.457 [info] > git -c user.useConfigOnly=true commit --quiet [15ms]
+2026-01-09 23:16:23.457 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2026-01-09 23:16:23.462 [info] > git config --get-all user.name [3ms]
+2026-01-09 23:16:23.467 [info] > git config --get-all user.email [3ms]
+2026-01-09 23:16:23.472 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:16:23.473 [info] > git config --get commit.template [3ms]
+2026-01-09 23:16:23.476 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-01-09 23:16:23.476 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:16:23.484 [info] > git status -z -uall [6ms]
+2026-01-09 23:16:23.484 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-01-09 23:16:24.691 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:16:24.695 [info] > git config --get commit.template [5ms]
+2026-01-09 23:16:24.698 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-01-09 23:16:24.699 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:16:24.706 [info] > git status -z -uall [5ms]
+2026-01-09 23:16:24.706 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-01-09 23:16:24.835 [info] > git ls-files --stage -- lab1.py [3ms]
+2026-01-09 23:16:24.843 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [5ms]
+2026-01-09 23:16:24.906 [info] > git show --textconv :lab1.py [5ms]
+2026-01-09 23:17:01.940 [info] > git config --get commit.template [3ms]
+2026-01-09 23:17:01.941 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:17:01.943 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-01-09 23:17:01.944 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:17:01.950 [info] > git status -z -uall [4ms]
+2026-01-09 23:17:01.952 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-01-09 23:17:02.064 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-09 23:17:02.071 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [5ms]
+2026-01-09 23:17:02.126 [info] > git show --textconv :lab1.py [5ms]
+2026-01-09 23:17:23.306 [info] > git config --get commit.template [3ms]
+2026-01-09 23:17:23.306 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-09 23:17:23.309 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-01-09 23:17:23.310 [warning] [Git][getBranch] No such branch: master
+2026-01-09 23:17:23.318 [info] > git status -z -uall [6ms]
+2026-01-09 23:17:23.318 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-01-09 23:17:23.453 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-09 23:17:23.460 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:17:23.514 [info] > git show --textconv :lab1.py [5ms]
+2026-01-09 23:17:25.743 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-09 23:17:25.743 [info] fatal: this operation must be run in a work tree
+2026-01-09 23:32:57.443 [info] > git show --textconv :lab1.py [10ms]
+2026-01-09 23:32:57.443 [info] > git show --textconv HEAD:lab1.py [7ms]
+2026-01-09 23:32:57.444 [info] > git ls-files --stage -- lab1.py [5ms]
+2026-01-09 23:32:57.446 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:32:57.447 [info] > git ls-tree -l HEAD -- lab1.py [5ms]
+2026-01-09 23:32:57.447 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:32:57.447 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:32:57.450 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:32:58.523 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-09 23:32:58.523 [info] fatal: this operation must be run in a work tree
+2026-01-09 23:45:54.763 [info] > git show --textconv :lab1.py [8ms]
+2026-01-09 23:45:54.764 [info] > git show --textconv HEAD:lab1.py [7ms]
+2026-01-09 23:45:54.764 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-09 23:45:54.767 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:45:54.768 [info] > git ls-tree -l HEAD -- lab1.py [6ms]
+2026-01-09 23:45:54.768 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:45:54.768 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:45:54.770 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:51:24.018 [info] > git show --textconv :lab1.py [15ms]
+2026-01-09 23:51:24.018 [info] > git show --textconv HEAD:lab1.py [10ms]
+2026-01-09 23:51:24.018 [info] > git ls-files --stage -- lab1.py [5ms]
+2026-01-09 23:51:24.024 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:51:24.025 [info] > git ls-tree -l HEAD -- lab1.py [8ms]
+2026-01-09 23:51:24.025 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:51:24.025 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:51:24.027 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:53:48.833 [info] > git show --textconv :lab1.py [12ms]
+2026-01-09 23:53:48.833 [info] > git show --textconv HEAD:lab1.py [9ms]
+2026-01-09 23:53:48.834 [info] > git ls-files --stage -- lab1.py [5ms]
+2026-01-09 23:53:48.837 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:53:48.838 [info] > git ls-tree -l HEAD -- lab1.py [6ms]
+2026-01-09 23:53:48.838 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:53:48.838 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:53:48.840 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [4ms]
+2026-01-09 23:57:04.593 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-09 23:57:04.593 [info] fatal: this operation must be run in a work tree
+2026-01-09 23:59:05.166 [info] > git show --textconv :lab1.py [14ms]
+2026-01-09 23:59:05.166 [info] > git show --textconv HEAD:lab1.py [9ms]
+2026-01-09 23:59:05.167 [info] > git ls-files --stage -- lab1.py [6ms]
+2026-01-09 23:59:05.172 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:59:05.173 [info] > git ls-tree -l HEAD -- lab1.py [8ms]
+2026-01-09 23:59:05.173 [info] fatal: Not a valid object name HEAD
+2026-01-09 23:59:05.173 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ccolinme/lab1/lab1.py.git?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-01-09 23:59:05.175 [info] > git cat-file -s 68ffadfed297af1aa8293831cb883ddfc45802ae [3ms]
+2026-01-10 00:01:22.619 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-10 00:01:22.619 [info] fatal: this operation must be run in a work tree
+2026-01-10 00:01:26.400 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-10 00:01:26.400 [info] fatal: this operation must be run in a work tree
+2026-01-10 00:01:30.159 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-10 00:01:30.159 [info] fatal: this operation must be run in a work tree
+2026-01-10 00:16:26.435 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:16:26.436 [info] > git config --get commit.template [6ms]
+2026-01-10 00:16:26.439 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2026-01-10 00:16:26.439 [warning] [Git][getBranch] No such branch: master
+2026-01-10 00:16:26.448 [info] > git status -z -uall [6ms]
+2026-01-10 00:16:26.449 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-01-10 00:18:07.433 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:18:07.434 [info] > git config --get commit.template [4ms]
+2026-01-10 00:18:07.439 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-01-10 00:18:07.452 [info] > git status -z -uall [9ms]
+2026-01-10 00:18:07.452 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-10 00:21:51.931 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:21:51.932 [info] > git config --get commit.template [5ms]
+2026-01-10 00:21:51.936 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-01-10 00:21:51.947 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-10 00:21:51.948 [info] > git status -z -uall [9ms]
+2026-01-10 00:22:15.506 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:22:15.506 [info] > git config --get commit.template [5ms]
+2026-01-10 00:22:15.513 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-01-10 00:22:15.525 [info] > git status -z -uall [8ms]
+2026-01-10 00:22:15.527 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-10 00:25:45.477 [info] > git ls-files --stage -- lab1.py [3ms]
+2026-01-10 00:25:45.480 [info] > git show --textconv :lab1.py [9ms]
+2026-01-10 00:25:45.485 [info] > git cat-file -s 974f81f6c4be51bba9b23f9103bebaf023806f22 [5ms]
+2026-01-10 00:25:45.564 [info] > git blame --root --incremental fe4e498967ec86e3defc15722f365223197ebd05 -- lab1.py [10ms]
+2026-01-10 00:25:46.319 [info] > git rev-parse --show-toplevel [3ms]
+2026-01-10 00:25:46.319 [info] fatal: this operation must be run in a work tree
+2026-01-10 00:26:06.857 [info] > git rev-parse --show-toplevel [2ms]
+2026-01-10 00:26:06.857 [info] fatal: this operation must be run in a work tree
+2026-01-10 00:26:09.080 [info] > git -c user.useConfigOnly=true commit --quiet [4123514ms]
+2026-01-10 00:26:09.080 [info] fatal: cannot lock ref 'HEAD': reference already exists
+2026-01-10 00:26:09.087 [info] > git config --get-all user.name [4ms]
+2026-01-10 00:26:09.093 [info] > git config --get-all user.email [4ms]
+2026-01-10 00:26:09.099 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:26:09.100 [info] > git config --get commit.template [4ms]
+2026-01-10 00:26:09.106 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-01-10 00:26:09.117 [info] > git status -z -uall [8ms]
+2026-01-10 00:26:09.117 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-10 00:26:09.316 [info] > git show --textconv :lab1.py [5ms]
+2026-01-10 00:26:09.317 [info] > git ls-files --stage -- lab1.py [3ms]
+2026-01-10 00:26:09.324 [info] > git cat-file -s 974f81f6c4be51bba9b23f9103bebaf023806f22 [4ms]
+2026-01-10 00:26:10.303 [info] [Git][getRemotes] No remotes found in the git config file
+2026-01-10 00:26:10.303 [info] > git config --get commit.template [5ms]
+2026-01-10 00:26:10.309 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-01-10 00:26:10.321 [info] > git status -z -uall [8ms]
+2026-01-10 00:26:10.323 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-10 00:26:10.410 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-10 00:26:10.416 [info] > git cat-file -s 974f81f6c4be51bba9b23f9103bebaf023806f22 [3ms]
+2026-01-10 00:26:10.434 [info] > git show --textconv :lab1.py [6ms]
+2026-01-10 00:30:22.374 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [15ms]
+2026-01-10 00:30:23.818 [info] > git show --textconv 4b825dc642cb6eb9a060e54bf8d69288fbee4904:lab1.py [15ms]
+2026-01-10 00:30:23.819 [info] > git show --textconv 9d4060b4f8e3a039da61f611b766ae9f3775c45e:lab1.py [11ms]
+2026-01-10 00:30:23.819 [info] > git ls-tree -l 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -- lab1.py [6ms]
+2026-01-10 00:30:23.819 [warning] [GitFileSystemProvider][stat] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:23.820 [warning] [GitFileSystemProvider][readFile] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:23.823 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [5ms]
+2026-01-10 00:30:23.941 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [11ms]
+2026-01-10 00:30:24.330 [info] > git check-ignore -v -z --stdin [4ms]
+2026-01-10 00:30:28.631 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [10ms]
+2026-01-10 00:30:29.587 [info] > git show --textconv 4b825dc642cb6eb9a060e54bf8d69288fbee4904:lab1.py [12ms]
+2026-01-10 00:30:29.587 [info] > git show --textconv 9d4060b4f8e3a039da61f611b766ae9f3775c45e:lab1.py [8ms]
+2026-01-10 00:30:29.587 [info] > git ls-tree -l 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -- lab1.py [4ms]
+2026-01-10 00:30:29.588 [warning] [GitFileSystemProvider][stat] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:29.588 [warning] [GitFileSystemProvider][readFile] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:29.591 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [5ms]
+2026-01-10 00:30:29.658 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [11ms]
+2026-01-10 00:30:30.348 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [8ms]
+2026-01-10 00:30:30.349 [info] > git show --textconv fe4e498967ec86e3defc15722f365223197ebd05:lab1.py [6ms]
+2026-01-10 00:30:30.352 [info] > git ls-tree -l fe4e498967ec86e3defc15722f365223197ebd05 -- lab1.py [5ms]
+2026-01-10 00:30:30.855 [info] > git check-ignore -v -z --stdin [3ms]
+2026-01-10 00:30:40.269 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [11ms]
+2026-01-10 00:30:41.196 [info] > git show --textconv 4b825dc642cb6eb9a060e54bf8d69288fbee4904:lab1.py [13ms]
+2026-01-10 00:30:41.196 [info] > git show --textconv 9d4060b4f8e3a039da61f611b766ae9f3775c45e:lab1.py [9ms]
+2026-01-10 00:30:41.196 [info] > git ls-tree -l 4b825dc642cb6eb9a060e54bf8d69288fbee4904 -- lab1.py [6ms]
+2026-01-10 00:30:41.196 [warning] [GitFileSystemProvider][stat] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:41.196 [warning] [GitFileSystemProvider][readFile] Empty tree - git:/home/ccolinme/lab1/lab1.py?%7B%22path%22%3A%22%2Fhome%2Fccolinme%2Flab1%2Flab1.py%22%2C%22ref%22%3A%224b825dc642cb6eb9a060e54bf8d69288fbee4904%22%7D
+2026-01-10 00:30:41.200 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [5ms]
+2026-01-10 00:30:41.263 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- /home/ccolinme/lab1/lab1.py [12ms]
+2026-01-10 00:30:42.298 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [7ms]
+2026-01-10 00:30:42.301 [info] > git show --textconv fe4e498967ec86e3defc15722f365223197ebd05:lab1.py [5ms]
+2026-01-10 00:30:42.303 [info] > git ls-tree -l fe4e498967ec86e3defc15722f365223197ebd05 -- lab1.py [6ms]
+2026-01-10 00:30:48.562 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [14ms]
+2026-01-10 00:30:57.660 [info] > git show --textconv :lab1.py [5ms]
+2026-01-10 00:30:57.663 [info] > git ls-files --stage -- lab1.py [3ms]
+2026-01-10 00:30:57.671 [info] > git cat-file -s 974f81f6c4be51bba9b23f9103bebaf023806f22 [4ms]
+2026-01-10 00:30:58.641 [info] > git ls-tree -l 9d4060b4f8e3a039da61f611b766ae9f3775c45e -- lab1.py [5ms]
+2026-01-10 00:30:58.643 [info] > git ls-tree -l fe4e498967ec86e3defc15722f365223197ebd05 -- lab1.py [4ms]
+2026-01-10 00:31:01.922 [info] > git show --textconv :lab1.py [5ms]
+2026-01-10 00:31:01.924 [info] > git ls-files --stage -- lab1.py [4ms]
+2026-01-10 00:31:01.930 [info] > git cat-file -s 974f81f6c4be51bba9b23f9103bebaf023806f22 [4ms]

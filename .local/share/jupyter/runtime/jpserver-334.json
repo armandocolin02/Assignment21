@@ -1,0 +1,13 @@
+{
+  "base_url": "/user/ccolinme/",
+  "hostname": "0.0.0.0",
+  "password": false,
+  "pid": 334,
+  "port": 8888,
+  "root_dir": "/home/ics-home",
+  "secure": false,
+  "sock": "",
+  "token": "b3b25f553d9c477ea742c12d835024f5",
+  "url": "http://jupyter-ccolinme:8888/user/ccolinme/",
+  "version": "2.16.0"
+}
